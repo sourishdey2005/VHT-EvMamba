@@ -35,6 +35,24 @@
 
 ---
 
+
+
+<img width="2336" height="1752" alt="c359ba7b-9367-4781-8610-e831826b3edb" src="https://github.com/user-attachments/assets/9c8e2aa3-c346-4aaf-8640-a4be0f302be2" />
+<img width="2336" height="1752" alt="6fa3f4b0-51b3-446b-a6d4-e897dedefa17" src="https://github.com/user-attachments/assets/d1ab72a0-640b-4e3c-8159-16eaccdb864d" />
+<img width="2336" height="1752" alt="8002c5e2-82fc-4491-906f-f451b2546342" src="https://github.com/user-attachments/assets/38483b2d-a6db-4019-b668-cefa68275a61" />
+<img width="2336" height="1752" alt="774ae75f-a162-4545-a3dd-fef9886f91f6" src="https://github.com/user-attachments/assets/5bab12a5-f685-4509-81b8-f787926f2a9e" />
+<img width="2336" height="1752" alt="d1150e69-15b4-4a1e-8573-d5f1b5962593" src="https://github.com/user-attachments/assets/91e6971d-0815-4602-8f3b-1e3875d571cf" />
+<img width="2336" height="1752" alt="9f9e6502-5f26-41db-863c-08ceaebf8164" src="https://github.com/user-attachments/assets/4cf3bcbf-d0b0-46ee-9146-ae5833dbeb11" />
+<img width="2336" height="1752" alt="528b463b-0276-4b7c-9705-bdbac2281267" src="https://github.com/user-attachments/assets/96d6ec22-cdc9-4e75-8aac-003aebfef5f2" />
+<img width="2336" height="1752" alt="abb1dda5-d59b-445e-85d3-7e653a0863a2" src="https://github.com/user-attachments/assets/8336bbe9-4e77-4b6e-bb8d-128a33a88d71" />
+<img width="2336" height="1752" alt="a79c1b44-5fd2-4ff4-ad8c-d560deff9ba5" src="https://github.com/user-attachments/assets/e59dbb9f-cc17-4904-80e3-0580cea99a68" />
+<img width="2336" height="1752" alt="73871ddc-1890-4314-9d67-60fcfac4fb31" src="https://github.com/user-attachments/assets/bc5f706d-3840-4050-87f6-1fc1e6dcbb61" />
+
+
+
+
+
+
 ## 1. Abstract & Clinical Motivation
 
 Volumetric segmentation of hepatocellular carcinoma (HCC) and secondary hepatic metastases from contrast-enhanced abdominal computed tomography (CT) is essential for surgical resection planning, future liver remnant (FLR) volumetry, and locoregional therapy targeting. However, automated 3D hepatic lesion segmentation remains challenging due to four coupled anatomical and algorithmic bottlenecks:
