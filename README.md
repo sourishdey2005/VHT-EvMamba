@@ -437,21 +437,3 @@ probs = outputs["probs"]              # Expected class probabilities (alpha / S)
 epistemic_u = outputs["uncertainty"]  # Single-pass epistemic uncertainty map U in [0, 1]: (1, 1, 96, 96, 64)
 pred_mask = torch.argmax(probs, dim=1)  # 0: Background, 1: Liver Parenchyma, 2: Hepatic Tumor
 
-```
-
----
-
-## 12. Citation
-
-If you build upon **VHT-EvMamba**, the liver-ROI-restricted multi-scale 3D Hessian vascular conditioning pipeline, or the 16-model LiTS17 benchmark suite, please cite:
-
-```bibtex
-@article{dey2026vhtevmamba,
-  title     = {VHT-EvMamba: Vascular-Conditioned Hessian-Guided Tri-Axial Evidential State-Space Network for 3D Hepatic Tumor Segmentation and Single-Pass Epistemic Uncertainty Estimation},
-  author    = {Dey, Sourish},
-  journal   = {IEEE Transactions on Medical Imaging},
-  year      = {2026},
-  note      = {School of Computer Science and Engineering, Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, India}
-}
-
-```
