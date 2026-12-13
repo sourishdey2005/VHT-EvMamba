@@ -1,4 +1,3 @@
-```markdown
 # VHT-EvMamba: Vascular-Conditioned Hessian-Guided Tri-Axial Evidential State-Space Network for 3D Hepatic Tumor Segmentation and Single-Pass Epistemic Uncertainty Estimation
 
 [![Python 3.13.16](https://img.shields.io/badge/Python-3.13.16-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
